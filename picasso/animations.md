@@ -271,6 +271,8 @@ Bouncy and Elastic are for once-moments only. Overshoot on a label or a state ch
 
 Durations: press 0.1–0.16s · hover 0.12–0.2s · overlay 0.2–0.3s · hero entrance 0.4–0.7s · page 0.6–1s · atmosphere 3–30s.
 
+Animations that feel slow are usually better snappier: around 200ms for interactive feedback, in line with the hover budget above. To build taste, recreate a good reference animation by hand, then compare yours against it in the DevTools Animations panel (easing curve, duration). For deeper animation craft see [Emil Kowalski's skills](https://github.com/emilkowalski/skills); for custom easing curves try [Easing Wizard](https://easingwizard.com/).
+
 ## Reduced motion
 
 Reduced motion means fewer and gentler, not none. Keep fades and color changes. Drop travel, scale, 3D, parallax, glitch, and ambient loops.
